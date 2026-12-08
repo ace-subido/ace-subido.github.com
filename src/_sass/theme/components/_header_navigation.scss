@@ -1,3 +1,6 @@
+@use "../base/variables" as theme;
+@use "../base/mixins" as mixins;
+
 .site-header {
   display: block;
   padding: 1rem 0;
@@ -7,9 +10,9 @@
 }
 
 .site-title {
-  @include grid-container;
-  color: $text-color;
-  @include site-column;
+  color: theme.$text-color;
+  @include mixins.site-column;
+  @include mixins.clearfix;
 
   a {
     font-weight: 400;
@@ -17,7 +20,7 @@
 
   .navigation-links-list {
     margin: 0;
-    @include inline-list;
+    @include mixins.inline-list;
 
     > li:first-child {
       padding-left: 0;

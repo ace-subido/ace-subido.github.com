@@ -1,7 +1,9 @@
+@use "../base/mixins" as mixins;
+
 .container {
-  @include grid-container;
-  @include site-column;
+  @include mixins.site-column;
   padding-bottom: 12rem;
+  @include mixins.clearfix;
 
   @media only screen and (min-width: 480px) {
     padding-bottom: 6rem;

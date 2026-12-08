@@ -1,3 +1,11 @@
+@mixin clearfix {
+  &::after {
+    clear: both;
+    content: "";
+    display: block;
+  }
+}
+
 @mixin inline-list() {
   padding-left: 0;
 

@@ -1,22 +1,18 @@
 ---
 ---
 
-@import "bourbon/bourbon";
-@import "neat/neat";
-@import "theme/base/variables";
-@import "theme/base/mixins";
-@import "theme/base/reset";
-@import "theme/base/base";
-@import "theme/base/typography";
-@import "theme/base/images";
-@import "theme/base/hr";
-@import "theme/components/buttons";
-@import "theme/components/container";
-@import "theme/components/footer";
-@import "theme/components/footnotes";
-@import "theme/components/header_navigation";
-@import "theme/components/landing";
-@import "theme/components/pager";
-@import "theme/components/post_page";
-@import "theme/components/posts_list";
-@import "theme/vendors/rougify_solarized";
+@use "theme/base/reset";
+@use "theme/base/base";
+@use "theme/base/typography";
+@use "theme/base/images";
+@use "theme/base/hr";
+@use "theme/components/buttons";
+@use "theme/components/container";
+@use "theme/components/footer";
+@use "theme/components/footnotes";
+@use "theme/components/header_navigation";
+@use "theme/components/landing";
+@use "theme/components/pager";
+@use "theme/components/post_page";
+@use "theme/components/posts_list";
+@use "theme/vendors/rougify_solarized";

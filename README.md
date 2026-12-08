@@ -3,31 +3,36 @@
 My personal website, portfolio and wiki. Uses:
 
 - `jekyll` for building the site
-- `sass` for building the CSS
+- Dart Sass for building the CSS
 - `kramdown` for markdown
 - `rouge` for syntax highlighting
 
 ## Development
 
-```
-$ brew install direnv
-$ direnv allow
+Install the Ruby version in `.ruby-version` with your Ruby version manager, then install the bundled dependencies.
+
+```sh
+gem install bundler -v 4.1.1
+bundle install
 
 # Development Mode
-$ bin/dev.sh
+bin/dev.sh
+
+# Build the site locally
+bundle exec rake build
 
 # Update production site
-$ rake deploy
+bundle exec rake deploy
 
 # Write a draft
-$ jekyll draft "<title>"
+bundle exec jekyll draft "<title>"
 
 # Publish a draft
-$ jekyll publish "_drafts/<title>"
+bundle exec jekyll publish "_drafts/<title>"
 ```
 
 ## Syntax Highlighting
 
 ```
-$ rougify style base16.solarized.dark > src/_sass/theme/vendors/_rougify_solarized.scss
+bundle exec rougify style base16.solarized.dark > src/_sass/theme/vendors/_rougify_solarized.scss
 ```

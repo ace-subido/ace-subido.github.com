@@ -1,6 +1,12 @@
+@use "sass:color";
+@use "../../theme/base/variables" as theme;
+@use "../base/variables" as consulting;
+@use "../../theme/base/mixins" as theme-mixins;
+@use "../base/mixins";
+
 .page-block {
-  @include clearfix;
   border-bottom: 1px solid #EEE;
+  @include theme-mixins.clearfix;
 
   // Variants
   &.-dark-block,
@@ -12,21 +18,21 @@
       color: white;
 
       &:hover {
-        color: darken(white, 10%);
+        color: color.adjust(white, $lightness: -10%);
       }
     }
   }
   &.-grey-block { background-color: #EEE; }
-  &.-dark-block { background-color: $brand-dark; }
-  &.-red-block { background-color: $brand-red; }
-  &.-blue-block { background-color: $brand-blue; }
+  &.-dark-block { background-color: consulting.$brand-dark; }
+  &.-red-block { background-color: theme.$brand-red; }
+  &.-blue-block { background-color: consulting.$brand-blue; }
 }
 
 .page-block-container {
-  @include grid-container;
-  @include block-padding;
   margin: 0 auto;
   display: block;
+  @include theme-mixins.clearfix;
+  @include mixins.block-padding;
 
   @media only screen and (min-width: 480px) {
     max-width: 768px;

@@ -1,10 +1,13 @@
+@use "sass:color";
+@use "./variables" as theme;
+
 a {
   text-decoration: none;
-  color: $brand-primary;
+  color: theme.$brand-primary;
   transition: color 200ms ease-in-out;
 
   &:hover {
-    color: darken($brand-primary, 10%);
+    color: color.adjust(theme.$brand-primary, $lightness: -10%);
   }
 }
 
@@ -54,7 +57,7 @@ code {
   font-size: 0.95rem;
   background-color: #f5f5f5;
   border-radius: 4px;
-  font-family: $monospaced-font-family;
+  font-family: theme.$monospaced-font-family;
 }
 
 pre {
@@ -66,9 +69,9 @@ pre {
   color: #333;
   word-break: break-all;
   word-wrap: break-word;
-  background-color: $solarized-bg-color;
+  background-color: theme.$solarized-bg-color;
   border-radius: 4px;
-  font-family: $monospaced-font-family;
+  font-family: theme.$monospaced-font-family;
 }
 
 pre {
@@ -82,10 +85,10 @@ pre {
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: $base-font-family;
+  font-family: theme.$base-font-family;
   line-height: 1.5;
   margin: 1.25rem 0 0.5rem;
-  color: $heading-color;
+  color: theme.$heading-color;
 }
 
 h1, h2, h3{
@@ -126,10 +129,10 @@ h6 {
 }
 
 blockquote {
-  border-left: 2px solid $brand-red;
+  border-left: 2px solid theme.$brand-red;
   font-size: 1rem;
   padding-left: 1.5rem;
-  color: lighten($text-color, 25%);
+  color: color.adjust(theme.$text-color, $lightness: 25%);
   margin: 2rem 0;
 
   p:last-child {
@@ -142,14 +145,14 @@ em, i {
 }
 
 .text-muted {
-  color: lighten($text-color, 35%);
+  color: color.adjust(theme.$text-color, $lightness: 35%);
 }
 
 dl {
   dt {
     font-weight: 700;
     font-size: 1rem;
-    color: $heading-color;
+    color: theme.$heading-color;
   }
 
   dd {

@@ -1,5 +1,7 @@
+@use "../../theme/base/mixins" as theme-mixins;
+
 .technology-list {
-  @include inline-list;
+  @include theme-mixins.inline-list;
 
   > li {
     display: block;

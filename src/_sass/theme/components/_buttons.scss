@@ -1,27 +1,30 @@
+@use "sass:color";
+@use "../base/variables" as theme;
+
 .button {
-  background-color: $brand-primary;
-  border: 1px solid $brand-primary;
-  border-radius: $base-border-radius;
+  background-color: theme.$brand-primary;
+  border: 1px solid theme.$brand-primary;
+  border-radius: theme.$base-border-radius;
   color: #fff;
   cursor: pointer;
   display: inline-block;
-  font-family: $base-font-family;
+  font-family: theme.$base-font-family;
   font-size: 1rem;
   -webkit-font-smoothing: antialiased;
   font-weight: 600;
   line-height: 1;
-  padding: $small-spacing $base-spacing;
+  padding: theme.$small-spacing theme.$base-spacing;
   text-decoration: none;
-  transition: background-color $base-duration $base-timing;
+  transition: background-color theme.$base-duration theme.$base-timing;
   user-select: none;
   vertical-align: middle;
   white-space: nowrap;
 
   &:hover,
   &:focus {
-    background-color: shade($brand-primary, 20%);
+    background-color: color.mix(#000, theme.$brand-primary, 20%);
     color: #fff;
-    border: 1px solid shade($brand-primary, 20%);
+    border: 1px solid color.mix(#000, theme.$brand-primary, 20%);
   }
 
   &:disabled {
@@ -29,7 +32,7 @@
     opacity: 0.5;
 
     &:hover {
-      background-color: $brand-primary;
+      background-color: theme.$brand-primary;
     }
   }
 

@@ -1,3 +1,3 @@
-#! /bin/sh
+#!/bin/sh
 
-bundle exec jekyll s --config _config.yml,_config_dev.yml
+exec bundle exec jekyll serve --config _config.yml,_config_dev.yml "$@"

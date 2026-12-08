@@ -1,8 +1,10 @@
+@use "./variables" as theme;
+
 body {
-  color: $text-color;
-  font-family: $base-font-family;
-  font-size: $base-font-size;
-  line-height: $base-line-height;
+  color: theme.$text-color;
+  font-family: theme.$base-font-family;
+  font-size: theme.$base-font-size;
+  line-height: theme.$base-line-height;
   -webkit-font-smoothing: antialiased;
   font-smoothing: antialiased;
   font-smooth: always;

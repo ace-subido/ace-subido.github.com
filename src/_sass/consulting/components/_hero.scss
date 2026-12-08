@@ -1,3 +1,8 @@
+@use "sass:color";
+@use "../base/variables" as consulting;
+@use "../../theme/base/mixins" as theme-mixins;
+@use "../base/mixins";
+
 .intro {
   h3 {
     line-height: 1.5;
@@ -6,10 +11,10 @@
 }
 
 .hero {
-  @include grid-container;
   width: 100%;
   background: url("../img/consulting/header_hero.jpeg") no-repeat center center;
   background-size: cover;
+  @include theme-mixins.clearfix;
 }
 
 .header-image {
@@ -25,19 +30,19 @@
 }
 
 .hero-text {
-  background: $brand-blue;
+  background: consulting.$brand-blue;
   color: white;
 
   @media only screen and (min-width: 768px){
-    @include grid-push(3, $header-grid);
+    margin-left: 50%;
   }
 
   .hero-text-container {
-    @include block-padding;
+    @include mixins.block-padding;
 
     a {
-      color: darken(white, 5%);
-      border-bottom: 1px solid darken(white, 5%);
+      color: color.adjust(white, $lightness: -5%);
+      border-bottom: 1px solid color.adjust(white, $lightness: -5%);
 
       &:hover {
         color: white;

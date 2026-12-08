@@ -1,23 +1,17 @@
 ---
 ---
 
-@import "bourbon/bourbon";
-@import "neat/neat";
-@import "theme/base/variables";
-@import "theme/base/mixins";
-@import "theme/base/reset";
-@import "theme/base/base";
-@import "theme/base/typography";
-@import "theme/base/images";
-@import "theme/base/hr";
-@import "theme/components/buttons";
-@import "consulting/base/images";
-@import "consulting/base/variables";
-@import "consulting/base/helpers";
-@import "consulting/base/mixins";
-@import "consulting/base/hr";
-@import "consulting/components/buttons";
-@import "consulting/components/page-blocks";
-@import "consulting/components/services-items";
-@import "consulting/components/case-study";
-@import "consulting/components/hero";
+@use "theme/base/reset";
+@use "theme/base/base";
+@use "theme/base/typography";
+@use "theme/base/images";
+@use "theme/base/hr";
+@use "theme/components/buttons";
+@use "consulting/base/images" as consulting-images;
+@use "consulting/base/helpers";
+@use "consulting/base/hr" as consulting-hr;
+@use "consulting/components/buttons" as consulting-buttons;
+@use "consulting/components/page-blocks";
+@use "consulting/components/services-items";
+@use "consulting/components/case-study";
+@use "consulting/components/hero";

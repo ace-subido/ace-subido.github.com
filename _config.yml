@@ -20,4 +20,4 @@ pagination:
   sort_reverse: true
 sass:
   sass_dir: _sass
-  style: :compact
+  style: compressed
